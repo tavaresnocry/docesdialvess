@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doceria Di Alves</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>🍰 Doceria Di Alves</h1>
+</nav>
+
+<section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h2>Doces que encantam 🍫</h2>
+        <p>Brigadeiros, bolos de pote, copos da felicidade e muito mais!</p>
+        <button onclick="comprar('Quero ver o cardápio')">Fazer Pedido</button>
+    </div>
+</section>
+
+<section class="produtos">
+    <h2>Nossos Produtos</h2>
+
+    <div class="grid">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="https://i.ytimg.com/vi/aX384FauHPg/maxresdefault.jpg">
+            <div class="info">
+                <h3>Brigadeiros</h3>
+                <p>Sortidos</p>
+                <button onclick="comprar('Brigadeiros')">Comprar</button>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpRq0b_OW7J0CNMbfdySk7UH0hJRD2uHaFJQ&s">
+            <div class="info">
+                <h3>Bolo de Pote</h3>
+                <p>- Prestígio
+- Morango
+- Ninho com nutella
+- maracujá
+- sensação
+- morango com ninho
+- dois amores
+- brigadeiro</p>
+                <button onclick="comprar('Bolo de Pote')">Comprar</button>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_9p_XALS10rHnkWYSydfWX3JAEuPkMWvWqQ&s">
+            <div class="info">
+                <h3>Salgados + Refri</h3>
+                <p>Combo completo</p>
+                <button onclick="comprar('Salgados + Refri')">Comprar</button>
+            </div>
+        </div>
+
+        <!-- NOVO CARD 4 -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSS3lcqXkTcgvzFwjxAu1TMBC6fEhvbTOR8A&s">
+            <div class="info">
+                <h3>Copo da Felicidade</h3>
+                <p>- Morango com brownie
+- Maracujá
+- Morango com uva
+- Kinder Bueno
+- Morangoffe
+- Uva</p>
+                <button onclick="comprar('Copo da Felicidade')">Comprar</button>
+            </div>
+        </div>
+
+        <!-- NOVO CARD 5 -->
+        <div class="card">
+            <img src="https://i.ytimg.com/vi/_XzEOhabsqk/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAptpfZvL9S_sVDe4sNlDkfg3eclQ">
+            <div class="info">
+                <h3>Coxinha de Morango</h3>
+                <p>Perfeitas pra qualquer momento</p>
+                <button onclick="comprar('Coxinha de morango')">Comprar</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<a class="whats" onclick="comprar('Olá! Quero fazer um pedido')">💬</a>
+
+<footer>
+    <p>© 2026 Doceria Di Alves</p>
+</footer>
+
+<script>
+function comprar(produto) {
+    let numero = "5511999867708"; // coloque seu número
+    let mensagem = `Olá! ${produto}`;
+    let url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
